@@ -1,0 +1,2 @@
+Welcome to the COMP467 wiki!
+This program was fully created with JAVA code, it has functionalities such as brush, pencil, eraser, rectangle , circle and line where you can change the color flawlessly, and choose transparency as you please. It's a Desktop app.
